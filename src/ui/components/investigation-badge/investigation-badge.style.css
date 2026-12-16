@@ -1,0 +1,24 @@
+.investigation-badge {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 30;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    border-radius: 8px;
+    background: rgba(15, 23, 42, 0.88);
+    border: 1.5px solid #809DFF;
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 600;
+    pointer-events: none;
+}
+
+.investigation-badge__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #809DFF;
+}

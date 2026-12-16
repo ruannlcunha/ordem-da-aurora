@@ -1,0 +1,43 @@
+.viewport-stage {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container-screen {
+  flex-shrink: 0;
+  transform-origin: center center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.portrait-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  width: 100vw;
+  height: 100dvh;
+  background-size: cover;
+  background-position: center;
+  background-image: url(../../../assets/img/backgrounds/CLOUDS.png);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.portrait-screen h1 {
+  width: 75%;
+  text-align: center;
+}
+
+.portrait-screen img {
+  height: 25%;
+}

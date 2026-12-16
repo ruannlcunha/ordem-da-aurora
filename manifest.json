@@ -1,0 +1,19 @@
+{
+    "theme_color": "#7682DB",
+    "background_color": "#000000",
+    "id": "https://ruannlcunha.github.io/ordem-da-aurora/",
+    "start_url": "https://ruannlcunha.github.io/ordem-da-aurora/",
+    "name": "Ordem da Aurora",
+    "short_name": "Ordem da Aurora",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+        "src": "https://ruannlcunha.github.io/ordem-da-aurora/icon512.png",
+        "sizes": "512x512",
+        "type": "image/png",
+        "purpose": "any maskable"
+        }
+    ],
+    "display": "fullscreen",
+    "orientation": "landscape"
+  }

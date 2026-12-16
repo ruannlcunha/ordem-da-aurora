@@ -1,0 +1,42 @@
+{
+  "name": "ordem-da-aurora",
+  "private": true,
+  "version": "0.2.0",
+  "homepage": "https://ruannlcunha.github.io/ordem-da-aurora/",
+  "type": "module",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "start": "vite --host",
+    "build": "vite build",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview",
+    "format": "npx prettier --write ./src"
+  },
+  "dependencies": {
+    "gifuct-js": "^2.1.2",
+    "howler": "^2.2.4",
+    "js-file-download": "^0.4.12",
+    "phaser": "^4.3.0",
+    "react": "^18.3.1",
+    "react-create-global-state": "^1.0.0",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7",
+    "react-toastify": "^9.1.3",
+    "zustand": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^8.57.1",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.3.5",
+    "gh-pages": "^6.1.1",
+    "prettier": "^2.8.8",
+    "vite": "^6.0.0",
+    "vite-plugin-pwa": "^0.21.1",
+    "workbox-window": "^7.1.0"
+  }
+}

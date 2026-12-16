@@ -1,0 +1,9 @@
+.game-map-screen {
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
+
+.phaser-canvas-host canvas {
+  display: block;
+}

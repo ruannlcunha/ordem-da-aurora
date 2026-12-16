@@ -1,0 +1,27 @@
+
+.start-screen {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--white);
+}
+
+.start-screen button {
+    border: solid 3px blue;
+    background-color: grey;
+    color: black;
+    text-align: center;
+    font-size: 42px;
+}
+
+.start-screen button:hover {
+    cursor: pointer;
+    opacity: 85%;
+}
+
+.start-screen button:active {
+    opacity: 70%;
+}
