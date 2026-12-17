@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Ordem da Aurora</string>
+    <string name="title_activity_main">Ordem da Aurora</string>
+    <string name="package_name">com.ordemdaaurora.game</string>
+    <string name="custom_url_scheme">com.ordemdaaurora.game</string>
+</resources>

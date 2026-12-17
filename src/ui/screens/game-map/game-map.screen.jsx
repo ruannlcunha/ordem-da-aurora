@@ -7,17 +7,7 @@ import { useKeyboard } from "../../../hook/phaser/use-keyboard.hook";
 import { OTHERS, TILES, TILESETS } from "../../../constants";
 import { MAPS } from "../../../database";
 import { DEFAULT_PHASER_CONFIG } from "../../../constants/game.constant";
-
-const CHARACTER = {
-    name: "Avatar",
-    sprite: {
-        idleSpritesheet: OTHERS.PLAYER_IDLE.src,
-        walkSpritesheet: OTHERS.PLAYER_WALK.src,
-        idleFrameCount: 6,
-        walkFrameCount: 6,
-        lupaOffSet: { x: 48, y: 28 }
-    },
-};
+import { CHARACTER } from "../../../constants/tests.constant";
 
 const INVESTIGATION_SCENE = {
     title: "InvestigationScene",

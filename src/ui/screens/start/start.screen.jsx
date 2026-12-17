@@ -1,5 +1,4 @@
 import "./start.style.css"
-import { OTHERS } from "../../../constants";
 import { ContainerScreen } from "../../components";
 import { useNavigate } from "react-router-dom"
 
@@ -9,8 +8,8 @@ export function StartScreen() {
     return (
         <ContainerScreen>
             <div className="start-screen">
-                <img src={OTHERS.SPRITE_TEST.src} alt={OTHERS.SPRITE_TEST.alt} style={{height: "400px"}}/>
-                <button onClick={()=>navigate("/game-map")}>Teste</button>
+                <button onClick={()=>navigate("/game-map")}>Cena de Investigação</button>
+                <button onClick={()=>navigate("/battle")}>Cena de Batalha</button>
             </div>
         </ContainerScreen>
     )

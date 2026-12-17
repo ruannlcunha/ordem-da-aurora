@@ -1,5 +1,6 @@
 import { createHashRouter } from "react-router-dom";
 import { 
+  BattleScreen,
   GameMapScreen,
   RootScreen,
   StartScreen,
@@ -21,6 +22,10 @@ export const router = createHashRouter([
       {
         path: `/game-map`,
         element: <GameMapScreen />,
+      },
+      {
+        path: `/battle`,
+        element: <BattleScreen />,
       },
     ],
   },

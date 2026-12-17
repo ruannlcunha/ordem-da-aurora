@@ -4,6 +4,7 @@
   "version": "0.2.0",
   "homepage": "https://ruannlcunha.github.io/ordem-da-aurora/",
   "type": "module",
+  "main": "electron/main.cjs",
   "scripts": {
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
@@ -11,7 +12,28 @@
     "build": "vite build",
     "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "format": "npx prettier --write ./src"
+    "format": "npx prettier --write ./src",
+    "electron:dev": "vite build && electron .",
+    "apk": "npm run build && npx cap sync android && cd android && gradlew assembleDebug && cd ..",
+    "exe:win": "vite build && electron-builder --win"
+  },
+  "build": {
+    "appId": "com.ordemdaaurora.game",
+    "productName": "Ordem da Aurora",
+    "directories": {
+      "output": "release/pc"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*"
+    ],
+    "win": {
+      "icon": "public/icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
   },
   "dependencies": {
     "gifuct-js": "^2.1.2",
@@ -29,6 +51,8 @@
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
     "eslint": "^8.57.1",
     "eslint-plugin-react": "^7.37.2",
     "eslint-plugin-react-hooks": "^4.6.2",

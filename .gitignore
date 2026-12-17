@@ -7,11 +7,33 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependências e builds web
 node_modules
-secretVariables.js
 dist
 dist-ssr
 *.local
+
+# Variáveis sensíveis e arquivos locais
+secretVariables.js
+.env
+.env.*
+!.env.example
+
+# Electron / Executáveis PC
+release/
+out/
+
+# Android / Capacitor / Gradle
+android/.gradle/
+android/app/build/
+android/build/
+android/captures/
+android/local.properties
+*.apk
+*.aab
+*.ap_
+*.keystore
+*.jks
 
 # Editor directories and files
 .vscode/*
